@@ -9,10 +9,11 @@ Con este repositorio pretendo mostrar y documentar algunos usos fundamentales, t
 ```
 data_issues_notes/
 ├── README.md                  # Resumen del repositorio, índice de proyectos y estado actual
-├── docs/                      # Documentación, bitácoras y hallazgos (en minúsculas por estándar)
-│   ├── notes_notas.md         # Notas generales de presentación en español e inglés.
-│   └── powerbi_electronic_sales_notes.md  # Bitácora específica de decisiones, DAX y errores resueltos
-├── powerbi_files/                   # Archivos fuente de Power BI (.pbix / .pbit)
-│   └── electronic_sales_24_26.pbix
-└── datasets/                      # (Opcional) Solo muestras limpias o diccionarios si no pesan demasiado
+├── docs/                      # Documentación, bitácoras y hallazgos 
+│   ├── notes_notas.md         # Notas generales de presentación en español e inglés. [Pendiente]
+│   └── powerbi_electronic_sales_notes.md  # Bitácora específica de decisiones, DAX y errores resueltos [Pendiente]
+├── myp-powerbi-electronic-sales-24-26
+    └── datasets/              # (Opcional) Solo muestras limpias o diccionarios si no pesan demasiado
+    └── powerbi_files/         # Archivos fuente de Power BI (.pbix / .pbit)
+        └── dashboard-24-26-electronics-sales_costumer-orders_nov-2026.pbix
 ```
