@@ -1,7 +1,9 @@
 # data_issues_notes
-*Fecha de inicio:* Agosto 2026
-*Última actualización:* ver commit changes
-*Autor:* Laura Rubik Aka Rubinet
+*Fecha de inicio:* Agosto 2026 </br>
+*Última actualización:* ver commit changes </br>
+*Autor:* Laura Rubik Aka Rubiiinet </br>
+*Propósito:* Educativo </br>
+*Origen de datos:* ficticios </br>
 
 Con este repositorio pretendo mostrar y documentar algunos usos fundamentales, tips y problemáticas más comunes en el procesamiento de datos de principio a fin (End to End) por lo pronto en Power BI
 
