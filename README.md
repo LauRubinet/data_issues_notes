@@ -14,12 +14,21 @@ Pues con este repositorio pretendo mostrar y documentar algunos usos **fundament
 📁 MAPA 
 ```
 data_issues_notes/
-├── README.md                  # Resumen del repositorio, índice de proyectos y estado actual
-├── docs/                      # Documentación, bitácoras y hallazgos 
-│   ├── notes_notas.md         # Notas generales de presentación en español e inglés. [Pendiente]
-│   └── powerbi_electronic_sales_notes.md  # Bitácora específica de decisiones, DAX y errores resueltos [Pendiente]
-├── myp-powerbi-electronic-sales-24-26
-    └── datasets/              # (Opcional) Solo muestras limpias o diccionarios si no pesan demasiado
-    └── powerbi_files/         # Archivos fuente de Power BI (.pbix / .pbit)
-        └── dashboard-24-26-electronics-sales_costumer-orders_nov-2026.pbix
+├── docs/
+│   └── notes.md
+├── myp-powerbi-electronic-sales-24-26/
+│   ├── datasets/
+│   │   ├── customers.csv
+│   │   └── orders.csv
+│   └── powerbi_files/
+│       └── dashboard-24-26-electronics-sales_costumer-orders_nov-2026.pbix
+├── myp-query_sales_flattable/
+│   ├── orders_feb.csv
+│   ├── orders_jan.csv
+│   ├── sales_flat.pbix
+│   ├── sales_flattable.csv
+│   └── sales_monthly.csv
+└── README.md
+
+``` ``` [cite: 4]
 ```
